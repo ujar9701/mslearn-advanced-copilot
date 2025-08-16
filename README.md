@@ -76,3 +76,39 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 
 Microsoft and any contributors reserve all other rights, whether under their respective copyrights, patents,
 or trademarks, whether by implication, estoppel or otherwise.
+
+# Getting Started
+
+## Prerequisites
+
+- Python 3.10
+- [pip](https://pip.pypa.io/en/stable/)
+- (Recommended) Use the provided dev container for a consistent environment
+
+## Install dependencies
+
+```sh
+pip install -r requirements.txt
+```
+
+## Run the FastAPI server
+
+```sh
+uvicorn main:app --reload
+```
+
+The API will be available at [http://localhost:8000](http://localhost:8000).
+
+## Open the API documentation
+
+You can view the interactive API docs at:
+
+```sh
+$BROWSER http://localhost:8000/docs
+```
+
+## Run the tests
+
+```sh
+pytest
+```
